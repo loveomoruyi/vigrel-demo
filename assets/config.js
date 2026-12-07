@@ -3,7 +3,7 @@
 window.VIGREL_CONFIG = {
   accountUrl: "",
   checkoutUrl: "",
-  siteUrl: "https://loveomoruyi.github.io/vigrel-demo",
+  siteUrl: "https://vigrelsystems.com",
   // Set a real address to show "Report a problem" links (footer, download page).
   supportEmail: ""
 };
